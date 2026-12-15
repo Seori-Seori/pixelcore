@@ -181,3 +181,6 @@ export * from './app/feel.js';
 // ---- explicit picks for names that two modules define differently (explicit exports win over `export *`)
 export { hexToLinear, hexToOklab, oklabToHex, wrap } from './core/math.js';
 export { DEPTH } from './gfx/depth.js';
+
+// Seori experimental image-first input (opt-in, not a replacement for procedural surfaces).
+export * from './paint/image-input.js';
